@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوت ديسكورد - أتمتة إعداد السيرفرات</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" alt="Logo" height="40"> ديسكورد بوت
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">المميزات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">الأسعار</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#commands">الأوامر</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">اتصل بنا</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary" href="/dashboard/">لوحة التحكم</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- قسم البطل -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="display-4 fw-bold">بوت ديسكورد المتكامل لإدارة السيرفرات</h1>
+                    <p class="lead">أتمتة كاملة لإنشاء وإدارة سيرفرات الديسكورد بضغطة زر واحدة</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#features" class="btn btn-primary btn-lg">استكشف الميزات</a>
+                        <a href="/dashboard/" class="btn btn-outline-light btn-lg">لوحة التحكم</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="images/bot-preview.png" alt="Bot Preview" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الميزات -->
+    <section id="features" class="features py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">ميزات البوت الرائعة</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-robot fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">إنشاء تلقائي للسيرفرات</h5>
+                            <p class="card-text">إنشاء سيرفر ديسكورد كامل مع كل الإعدادات خلال ثوانٍ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-ticket-alt fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">نظام التذاكر المتكامل</h5>
+                            <p class="card-text">نظام تذاكر لدعم الأعضاء وإدارة الاستفسارات</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">أنظمة الحماية</h5>
+                            <p class="card-text">حماية متقدمة ضد السبام والمخربين والمشاكل الشائعة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسعار -->
+    <section id="pricing" class="pricing py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">خطط الأسعار</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center">
+                            <h4>المجانية</h4>
+                            <h3>0$ <small>/شهر</small></h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> إنشاء 3 سيرفرات</li>
+                                <li><i class="fas fa-check text-success"></i> نظام تذاكر أساسي</li>
+                                <li><i class="fas fa-times text-danger"></i> نسخ احتياطي</li>
+                                <li><i class="fas fa-times text-danger"></i> دعم فني</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer text-center">
+                            <a href="#" class="btn btn-outline-primary">ابدأ الآن</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 featured">
+                        <div class="card-header text-center bg-primary text-white">
+                            <h4>المحترف</h4>
+                            <h3>5$ <small>/شهر</small></h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> إنشاء سيرفرات غير محدود</li>
+                                <li><i class="fas fa-check text-success"></i> نظام تذاكر متقدم</li>
+                                <li><i class="fas fa-check text-success"></i> نسخ احتياطي أسبوعي</li>
+                                <li><i class="fas fa-check text-success"></i> دعم فني خلال 24 ساعة</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer text-center">
+                            <a href="#" class="btn btn-primary">اشترك الآن</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center">
+                            <h4>الشركات</h4>
+                            <h3>15$ <small>/شهر</small></h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> كل ميزات المحترف</li>
+                                <li><i class="fas fa-check text-success"></i> نسخ احتياطي يومي</li>
+                                <li><i class="fas fa-check text-success"></i> دعم فني على مدار الساعة</li>
+                                <li><i class="fas fa-check text-success"></i> تخصيص متقدم للبوت</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer text-center">
+                            <a href="#" class="btn btn-outline-primary">تواصل معنا</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأوامر -->
+    <section id="commands" class="commands py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">أوامر البوت</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5>أوامر الإدارة</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="command-item">
+                                <code>/setup-server</code>
+                                <p>إنشاء سيرفر جديد مع الإعدادات المبدئية</p>
+                            </div>
+                            <div class="command-item">
+                                <code>/setup-tickets</code>
+                                <p>إعداد نظام التذاكر في السيرفر</p>
+                            </div>
+                            <div class="command-item">
+                                <code>/setup-welcome</code>
+                                <p>تخصيص رسالة الترحيب</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5>أوامر الإشراف</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="command-item">
+                                <code>/mute @user</code>
+                                <p>كتم عضو في السيرفر</p>
+                            </div>
+                            <div class="command-item">
+                                <code>/kick @user</code>
+                                <p>طرد عضو من السيرفر</p>
+                            </div>
+                            <div class="command-item">
+                                <code>/purge 10</code>
+                                <p>حذف عدد من الرسائل</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا -->
+    <section id="contact" class="contact py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">اتصل بنا</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">الاسم</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">الرسالة</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">إرسال</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">معلومات التواصل</h5>
+                            <p><i class="fas fa-envelope me-2"></i> info@discordbot.com</p>
+                            <p><i class="fas fa-link me-2"></i> https://discordbot.com</p>
+                            <p><i class="fab fa-discord me-2"></i> انضم إلى سيرفر الدعم</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 بوت ديسكورد. جميع الحقوق محفوظة.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-discord fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

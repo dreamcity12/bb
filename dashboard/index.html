@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم البوت</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+    <div class="dashboard-container">
+        <!-- الشريط الجانبي -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <img src="../images/logo.png" alt="Logo" height="40">
+                <span>لوحة التحكم</span>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#"><i class="fas fa-server"></i> إدارة السيرفرات</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> الإعدادات</a></li>
+                <li><a href="#"><i class="fas fa-ticket-alt"></i> التذاكر</a></li>
+                <li><a href="#"><i class="fas fa-chart-bar"></i> الإحصائيات</a></li>
+                <li><a href="#"><i class="fas fa-question-circle"></i> الدعم</a></li>
+                <li><a href="#"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</a></li>
+            </ul>
+        </div>
+
+        <!-- المحتوى الرئيسي -->
+        <div class="main-content">
+            <!-- شريط العنوان -->
+            <div class="topbar">
+                <div class="search-box">
+                    <input type="text" placeholder="بحث...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="user-info">
+                    <img src="../images/user-avatar.png" alt="User" class="user-avatar">
+                    <span>اسم المستخدم</span>
+                </div>
+            </div>
+
+            <!-- محتوى اللوحة -->
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>5</h3>
+                                <p>السيرفرات</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>250</h3>
+                                <p>الأعضاء</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-ticket-alt"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>12</h3>
+                                <p>التذاكر النشطة</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>1,245</h3>
+                                <p>الرسائل اليوم</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-md-8">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5>السيرفرات الخاصة بي</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="server-list">
+                                    <div class="server-item">
+                                        <img src="../images/server-icon.png" alt="Server" class="server-icon">
+                                        <div class="server-info">
+                                            <h6>سيرفر الألعاب</h6>
+                                            <p>125 عضو | 5 قنوات</p>
+                                        </div>
+                                        <div class="server-actions">
+                                            <button class="btn btn-sm btn-primary">إدارة</button>
+                                        </div>
+                                    </div>
+                                    <div class="server-item">
+                                        <img src="../images/server-icon.png" alt="Server" class="server-icon">
+                                        <div class="server-info">
+                                            <h6>سيرفر المجتمع</h6>
+                                            <p>80 عضو | 3 قنوات</p>
+                                        </div>
+                                        <div class="server-actions">
+                                            <button class="btn btn-sm btn-primary">إدارة</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5>النشاط الحديث</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="activity-list">
+                                    <div class="activity-item">
+                                        <i class="fas fa-plus-circle text-success"></i>
+                                        <div class="activity-info">
+                                            <p>تم إنشاء سيرفر جديد</p>
+                                            <small>منذ 5 دقائق</small>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <i class="fas fa-user-plus text-info"></i>
+                                        <div class="activity-info">
+                                            <p>عضو جديد انضم</p>
+                                            <small>منذ 15 دقيقة</small>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <i class="fas fa-ticket-alt text-warning"></i>
+                                        <div class="activity-info">
+                                            <p>تذكرة جديدة مفتوحة</p>
+                                            <small>منذ 30 دقيقة</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

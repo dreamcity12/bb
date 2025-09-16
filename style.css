@@ -1,0 +1,98 @@
+:root {
+    --primary-color: #5865F2;
+    --secondary-color: #424549;
+    --dark-color: #1e2124;
+    --light-color: #f8f9fa;
+}
+
+body {
+    font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 76px;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #7289da 100%);
+    color: white;
+    padding: 100px 0;
+}
+
+.features .card {
+    transition: transform 0.3s;
+}
+
+.features .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.pricing .card {
+    transition: all 0.3s;
+}
+
+.pricing .card.featured {
+    transform: scale(1.05);
+    border: 2px solid var(--primary-color);
+}
+
+.pricing .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.command-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.command-item:last-child {
+    border-bottom: none;
+}
+
+.command-item code {
+    background-color: #f4f4f4;
+    padding: 2px 5px;
+    border-radius: 3px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #4752c4;
+    border-color: #4752c4;
+}
+
+.card-header h3 {
+    margin: 0;
+}
+
+.list-unstyled li {
+    padding: 5px 0;
+}
+
+/* تصميم متجاوب */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 0;
+        text-align: center;
+    }
+    
+    .pricing .card.featured {
+        transform: scale(1);
+    }
+    
+    body {
+        padding-top: 66px;
+    }
+}
